@@ -9,13 +9,6 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 
 ---
 
-### Languages
-
-| Language | Proficiency |
-| :--- | :--- |
-| **Python** | Intermediate |
-| **C++** | Beginner–Intermediate |
-
 ---
 
 ### **Pinned Projects** 
