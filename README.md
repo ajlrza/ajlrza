@@ -18,7 +18,6 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 <br>
 • [**AetherRouter**](https://github.com/ajlrza/AetherRouter): Async, multi-provider LLM routing and fallback engine
 <br>
-• [**IntelDeep**](https://github.com/ajlrza/IntelDeep): Lightweight, deep learning library & benchmark against Intel I3
 
 ---
 
