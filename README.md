@@ -20,7 +20,7 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 <br>
 • [**Syneuro**](https://github.com/ajlrza/Syneuro): A Groq-based lightweight Quantum-inspired Emotion Layer for AI Chatbots
 
-> Other misc projects are at [**MISC**](https://github.com/ajlrza/ajlrza/MISC_PROJECTS)
+> Other misc projects are at [**MISC**](https://github.com/ajlrza/ajlrza/blob/main/MISC_PROJECTS.md)
 
 ---
 
