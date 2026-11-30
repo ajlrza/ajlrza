@@ -9,8 +9,6 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 
 ---
 
----
-
 ### **Pinned Projects** 
 > Projects that I am currently building for fun
 
@@ -31,9 +29,11 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 
 > Conceptual co-author, with experience in synthesizing literature into a coherent research question.
 
-• [**First-Token Broadcasters: Mechanistic Origins of Language Identity and Distributed Robustness in Transformers**](https://arxiv.org/abs/2606.22361): Paper on the mechanistic origins of language identity and distributed robustness in Transformers.
+• [**One Head Away from Language Confusion: Single Attention Heads Across Model Families**](https://arxiv.org/abs/2606.22361): Paper on evaluating language confusion failure mode present in single attention heads from multilingual LLMs.
 <br>
 • [**FTB Graph: Determining and Validating First-token Broadcasters and Language-Identity Head Circuits in Multilingual Language Models**](https://arxiv.org/abs/2609.30954): Paper on determining and validating first-token broadcasters and language-identity head circuits in multilingual LLMs.
+<br>
+• [**First-Token Broadcasters: Mechanistic Origins of Language Identity and Distributed Robustness in Transformers**](https://arxiv.org/abs/2606.22361): Paper on the mechanistic origins of language identity and distributed robustness in Transformers.
 <br>
 
 ```First-author```:
