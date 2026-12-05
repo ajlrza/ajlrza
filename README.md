@@ -44,17 +44,6 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 • [**Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning**](https://github.com/ajlrza/Workshop-Reliability-Performance-of-Schemas): Reproducing Table 7 claim on fine-tuning learning rates across LoRA, DoRA, MiLoRA, init[AB], and PiSSA
 
 ---
-
-### **🤝 Open-Source & Community Contribution** [Auxilliary]
-> Worked with an experiment codebase for imitation learning, contributed to the infrastructure side.
-
-> Infrastructure-oriented, understanding data transformation in experiment workflows.
-
-• jetspace-imitation-learning: 
-  1. [Dataset Loading Optimization](https://github.com/LeeMarshall1113/jetspace-imitation-learning/pull/9) - Optimized dataset loading by implementing options-based selective NPZ decompression and adding fail-first guard clauses to skip invalid episodes early.
-  2. [Data Pipeline Refactor](https://github.com/LeeMarshall1113/jetspace-imitation-learning/pull/11) - Refactored data pipeline architecture by decoupling Episode into a standalone dataclass, upgrading EpisodeBuffer storage mechanics, and updating the demo collection script for compatibility.
-
----
   
 ### Hobby
 * **Reading theoretical whitepapers & engineering blogs**
