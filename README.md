@@ -13,6 +13,7 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 
 • [**TsundereQwen3-8B-SFT**](https://github.com/ajlrza/Syneuro): SLM fine-tuned with SFT & LoRA + Hand-written dataset on Tsundere persona, speech patterns, and reasoning
 <br>
+<br>
 • [**PhyQwen2.5-1.5B-Distill**](https://github.com/ajlrza/Syneuro): SLM fine-tuned with SFT & LoRA + Distilled from Qwen3.5-27B reasoning on UGPhysics dataset
 
 > I built LLM application frameworks, devtools & utils, and other contributions at [**MISC**](https://github.com/ajlrza/ajlrza/blob/main/MISC_PROJECTS.md)
@@ -28,15 +29,20 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 
 • [**One Head Away from Language Confusion: Single Attention Heads Across Model Families**](https://arxiv.org/abs/2606.22361): Paper on determining language confusion failure mode present in single attention heads from multilingual LLMs.
 <br>
+<br>
 • [**FTB Graph: Determining and Validating First-token Broadcasters and Language-Identity Head Circuits in Multilingual Language Models**](https://arxiv.org/abs/2609.30954): Paper on determining and validating first-token broadcasters and language-identity head circuits in multilingual LLMs.
 <br>
+<br>
 • [**First-Token Broadcasters: Mechanistic Origins of Language Identity and Distributed Robustness in Transformers**](https://arxiv.org/abs/2606.22361): Paper on the mechanistic origins of language identity and distributed robustness in Transformers.
+<br>
 <br>
 
 ```First-author```:
 > Currently designing an entire research project
 
 • [**Is Constrained Narrating Reliable for Multimodal Visual Novels? An Evaluation of Schematic Input Performance in MLLMs**](https://github.com/ajlrza/Workshop-Reliability-Performance-of-Schemas): Paper on multimodal LLM evaluation in constrained decoding and state consistency for generated visual novel scenes.
+
+<br>
 
 ```Experiment Reproduction```:
 > Reproducing singular claims per research papers
@@ -47,7 +53,7 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
   
 ### Hobby
 * **Reading theoretical whitepapers & engineering blogs**
-  <br>
+
   ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)
   ![Substack](https://img.shields.io/badge/Substack-%23006f5c.svg?style=for-the-badge&logo=substack&logoColor=white)
 
