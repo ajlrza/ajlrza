@@ -12,24 +12,19 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 ### **Pinned Projects** 
 > Projects that I am currently building for fun
 
-• [**MemoryGate**](https://github.com/ajlrza/MemoryGate): A lightweight memory layer for roleplay chat agents
-<br>
-• [**AetherRouter**](https://github.com/ajlrza/AetherRouter): Async, multi-provider LLM routing and fallback engine
-<br>
-• [**Syneuro**](https://github.com/ajlrza/Syneuro): A Groq-based lightweight Quantum-inspired Emotion Layer for AI Chatbots
-<br>
+• [**TsundereQwen3-8B-SFT**](https://github.com/ajlrza/Syneuro): SLM fine-tuned with SFT & LoRA + Hand-written dataset on Tsundere persona, speech patterns, and thinking
 • [**PhyQwen2.5-1.5B-Distill**](https://github.com/ajlrza/Syneuro): SLM fine-tuned with SFT & LoRA + Distilled from Qwen3.5-27B reasoning on UGPhysics dataset
 
-> Other misc projects are at [**MISC**](https://github.com/ajlrza/ajlrza/blob/main/MISC_PROJECTS.md)
+> I built LLM application frameworks, devtools & utils, and other contributions at [**MISC**](https://github.com/ajlrza/ajlrza/blob/main/MISC_PROJECTS.md)
 
 ---
 
 ### **🔬 LLM Research** 
 
 ```Co-author```:
-> Co-authored two papers, contributed to the paper structure, research questions, evaluation, and running experiments.
+> Co-authored two papers, contributed to the paper structure, research questions and framing.
 
-> Conceptual co-author, with experience in synthesizing literature into a coherent research question.
+> Conceptual co-author, with experience in synthesizing literature, analyzing data and results.
 
 • [**One Head Away from Language Confusion: Single Attention Heads Across Model Families**](https://arxiv.org/abs/2606.22361): Paper on determining language confusion failure mode present in single attention heads from multilingual LLMs.
 <br>
