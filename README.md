@@ -8,8 +8,8 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 ### 💻 Current Status: 
 _Self-learning, finalizing projects, and working on research papers_
 
-### 🤖 Areas: 
-_Efficient AI, Post-training, Language Models_
+### 🤖 Area: 
+_Post-trained LLMs Evaluation & Training_
 
 ---
 
@@ -47,9 +47,9 @@ Self-directed research in **large language models**, pursued to deepen my unders
     
     >First-token broadcasters and language-identity head circuits in multilingual LLMs.
     
-  * **First-Token Broadcasters: Mechanistic Origins of Language Identity and Distributed Robustness in Transformers** \[[Paper](https://arxiv.org/abs/2606.22361)\] 
+  * **First-Token Broadcasters: Mechanistic Origins of Language Identity and Distributed Robustness in Transformers**. \[[Paper](https://arxiv.org/abs/2606.22361)\] 
 
-    >Mechanistic origins of language identity and distributed robustness in Transformers.
+    >Mechanistic origins of language identity and distributed robustness in multilingual LLMs.
 
 ---
 
@@ -57,7 +57,7 @@ Self-directed research in **large language models**, pursued to deepen my unders
 
 ---
 
-Self-directed experiment reproduction in **Efficient AI** and **Post-training**; learning memory-centric inferencing, training, and fine-tuning
+Self-directed experiment reproduction
 
 • **Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning** \[[Link](https://github.com/ajlrza/Workshop-Reliability-Performance-of-Schemas)\]
 
