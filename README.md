@@ -17,6 +17,8 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 • [**AetherRouter**](https://github.com/ajlrza/AetherRouter): Async, multi-provider LLM routing and fallback engine
 <br>
 • [**Syneuro**](https://github.com/ajlrza/Syneuro): A Groq-based lightweight Quantum-inspired Emotion Layer for AI Chatbots
+<br>
+• [**PhyQwen2.5-1.5B-Distill**](https://github.com/ajlrza/Syneuro): SLM fine-tuned with SFT & LoRA + Distilled from Qwen3.5-27B reasoning on UGPhysics dataset
 
 > Other misc projects are at [**MISC**](https://github.com/ajlrza/ajlrza/blob/main/MISC_PROJECTS.md)
 
@@ -41,6 +43,10 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 
 • [**Is Constrained Narrating Reliable for Multimodal Visual Novels? An Evaluation of Schematic Input Performance in MLLMs**](https://github.com/ajlrza/Workshop-Reliability-Performance-of-Schemas): Paper on multimodal LLM evaluation in constrained decoding and state consistency for generated visual novel scenes.
 
+```Experiment Reproduction```:
+> Reproducing singular claims per research papers
+
+• [**Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning**](https://github.com/ajlrza/Workshop-Reliability-Performance-of-Schemas): Reproducing Table 7 claim on fine-tuning learning rates across LoRA, DoRA, MiLoRA, init[AB], and PiSSA
 
 ---
 
