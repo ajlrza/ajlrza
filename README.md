@@ -11,6 +11,9 @@ _Self-learning, finalizing projects, and working on research papers_
 ### 🤖 Area: 
 _Post-training LLMs & Evaluation_
 
+### 🤖 Interest:
+_Continual Learning, Catastrophic Forgetting, Test-time Compute_
+
 ---
 
 ### **Pinned Projects** 
