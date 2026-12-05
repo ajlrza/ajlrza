@@ -12,7 +12,8 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 ### **Pinned Projects** 
 > Projects that I am currently building for fun
 
-• [**TsundereQwen3-8B-SFT**](https://github.com/ajlrza/Syneuro): SLM fine-tuned with SFT & LoRA + Hand-written dataset on Tsundere persona, speech patterns, and thinking
+• [**TsundereQwen3-8B-SFT**](https://github.com/ajlrza/Syneuro): SLM fine-tuned with SFT & LoRA + Hand-written dataset on Tsundere persona, speech patterns, and reasoning
+<br>
 • [**PhyQwen2.5-1.5B-Distill**](https://github.com/ajlrza/Syneuro): SLM fine-tuned with SFT & LoRA + Distilled from Qwen3.5-27B reasoning on UGPhysics dataset
 
 > I built LLM application frameworks, devtools & utils, and other contributions at [**MISC**](https://github.com/ajlrza/ajlrza/blob/main/MISC_PROJECTS.md)
