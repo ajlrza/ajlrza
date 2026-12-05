@@ -10,7 +10,6 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 ---
 
 ### **Pinned Projects** 
-> Projects that I am currently building for fun
 
 • [**TsundereQwen3-8B-SFT**](https://github.com/ajlrza/Syneuro): SLM fine-tuned with SFT & LoRA + Hand-written dataset on Tsundere persona, speech patterns, and reasoning
 <br>
