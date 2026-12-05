@@ -9,7 +9,7 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 _Self-learning, finalizing projects, and working on research papers_
 
 ### 🤖 Area: 
-_Post-trained LLMs Evaluation & Training_
+_Post-trained LLMs Training & Evaluation_
 
 ---
 
