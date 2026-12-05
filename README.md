@@ -5,7 +5,11 @@ the mechanisms in computers and also build new things with the learned mechanism
 
 To sum up, I'm generally curious on how things work and tend to chase novelty. But I'm mainly under the AI field.
 
-### 💻 Current Status: Self-learning, finalizing projects, and working on research papers
+### 💻 Current Status: 
+_Self-learning, finalizing projects, and working on research papers_
+
+### 🤖 Areas: 
+_Efficient AI, Post-training, Language Models_
 
 ---
 
@@ -20,34 +24,44 @@ To sum up, I'm generally curious on how things work and tend to chase novelty. B
 
 ---
 
-### **🔬 LLM Research** 
+### 🔬 LLM Research
 
-```Co-author```:
-> Co-authored two papers, contributed to the paper structure, research questions and framing.
+Self-directed research in **large language models**, pursued to deepen my understanding of scientific methodology and LLM internals. Across multiple co-authored and first-author projects, I contributed to paper design, literature synthesis, and empirical data analysis.
 
-> Conceptual co-author, with experience in synthesizing literature, analyzing data and results.
+---
 
-• [**One Head Away from Language Confusion: Single Attention Heads Across Model Families**](https://arxiv.org/abs/2606.22361): Paper on determining language confusion failure mode present in single attention heads from multilingual LLMs.
-<br>
-<br>
-• [**FTB Graph: Determining and Validating First-token Broadcasters and Language-Identity Head Circuits in Multilingual Language Models**](https://arxiv.org/abs/2609.30954): Paper on determining and validating first-token broadcasters and language-identity head circuits in multilingual LLMs.
-<br>
-<br>
-• [**First-Token Broadcasters: Mechanistic Origins of Language Identity and Distributed Robustness in Transformers**](https://arxiv.org/abs/2606.22361): Paper on the mechanistic origins of language identity and distributed robustness in Transformers.
-<br>
-<br>
+* **First-Author**
+  
+  * **Is Constrained Narrating Reliable for Multimodal Visual Novels? An Evaluation of Schematic Input Performance in MLLMs**
+    
+    >Designing the full project on constrained decoding and state consistency in visual novel scene generation.
 
-```First-author```:
-> Currently designing an entire research project
 
-• [**Is Constrained Narrating Reliable for Multimodal Visual Novels? An Evaluation of Schematic Input Performance in MLLMs**](https://github.com/ajlrza/Workshop-Reliability-Performance-of-Schemas): Paper on multimodal LLM evaluation in constrained decoding and state consistency for generated visual novel scenes.
+* **Co-Author**
+  
+  * **One Head Away from Language Confusion: Single Attention Heads Across Model Families** \[[Paper](https://arxiv.org/abs/2606.22361)\]
+    
+    >Language confusion failure modes in single attention heads across multilingual LLMs.
+    
+  * **FTB Graph: Determining and Validating First-token Broadcasters and Language-Identity Head Circuits in Multilingual Language Models** \[[Paper](https://arxiv.org/abs/2606.22361)\]
+    
+    >First-token broadcasters and language-identity head circuits in multilingual LLMs.
+    
+  * **First-Token Broadcasters: Mechanistic Origins of Language Identity and Distributed Robustness in Transformers** \[[Paper](https://arxiv.org/abs/2606.22361)\] 
 
-<br>
+    >Mechanistic origins of language identity and distributed robustness in Transformers.
 
-```Experiment Reproduction```:
-> Reproducing singular claims per research papers
+---
 
-• [**Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning**](https://github.com/ajlrza/Workshop-Reliability-Performance-of-Schemas): Reproducing Table 7 claim on fine-tuning learning rates across LoRA, DoRA, MiLoRA, init[AB], and PiSSA
+### 🔬 Experiment Reproduction
+
+---
+
+Self-directed experiment reproduction in **Efficient AI** and **Post-training**; learning memory-centric inferencing, training, and fine-tuning
+
+• **Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning** \[[Link](https://github.com/ajlrza/Workshop-Reliability-Performance-of-Schemas)\]
+
+>Table 7 claim on fine-tuning learning rates across LoRA, DoRA, MiLoRA, init[AB], and PiSSA
 
 ---
   
