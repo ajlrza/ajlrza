@@ -18,7 +18,7 @@ _Continual Learning, Catastrophic Forgetting_
 
 ### **Pinned Projects** 
 
-• [**TsundereQwen3-8B-SFT**](https://github.com/ajlrza/TsundereQwen3-8B-SFT): SLM fine-tuned with SFT & LoRA + Hand-written dataset on Tsundere persona, speech patterns, and reasoning
+• [**TsundereQwen3-8B-SFT**](https://github.com/ajlrza/TsundereQwen3-8B-SFT) [SOON]: SLM fine-tuned with SFT & LoRA + Hand-written dataset on Tsundere persona, speech patterns, and reasoning
 <br>
 <br>
 • [**PhyQwen2.5-1.5B-Distill**](https://github.com/ajlrza/PhyQwen2.5-1.5B-Distill): SLM fine-tuned with SFT & LoRA + Distilled from Qwen3.5-27B reasoning on UGPhysics dataset
