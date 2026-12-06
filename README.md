@@ -18,6 +18,9 @@ _Continual Learning, Catastrophic Forgetting_
 
 ### **Pinned Projects** 
 
+• [**MemoryGate**](https://github.com/ajlrza/MemoryGate): A lightweight memory layer for roleplay chat agents
+<br>
+<br>
 • [**TsundereQwen3-8B-SFT**](https://github.com/ajlrza/TsundereQwen3-8B-SFT) [SOON]: SLM fine-tuned with SFT & LoRA + Hand-written dataset on Tsundere persona, speech patterns, and reasoning
 <br>
 <br>
