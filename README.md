@@ -14,6 +14,12 @@ _Post-training LLMs & Evaluation_
 ### 🤖 Areas I'm Exploring:
 _Continual Learning, Catastrophic Forgetting_
 
+### Question I seek: 
+"How do we model human intelligence onto computers?" 
+I believe that human intelligence has its own quirk that we cannot simply reproduce with silicon, therefore
+we can instead model and perform work-arounds that can achieve near-similar intelligence as humans.
+I explore this question by synthesizing literature, writing scientific claims, and adapting pre-trained models.
+
 ---
 
 ### **Pinned Projects** 
