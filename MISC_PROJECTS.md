@@ -3,6 +3,8 @@
 Other parts of the portfolio are listed here, which were short-term interests I took on.
 
 ```LLM Application Frameworks```
+
+• [**MemoryGate**](https://github.com/ajlrza/MemoryGate): A lightweight memory layer for roleplay chat agents
 <br>
 <br>
 • [**Syneuro**](https://github.com/ajlrza/Syneuro): A Groq-based lightweight Quantum-inspired Emotion Layer for AI Chatbots
