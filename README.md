@@ -18,9 +18,6 @@ _Continual Learning, Catastrophic Forgetting_
 
 ### **Pinned Projects** 
 
-• [**MemoryGate**](https://github.com/ajlrza/MemoryGate): A lightweight memory layer for roleplay chat agents
-<br>
-<br>
 • [**TsundereQwen3-8B-SFT**](https://github.com/ajlrza/TsundereQwen3-8B-SFT) [SOON]: SLM fine-tuned with SFT & LoRA + Hand-written dataset on Tsundere persona, speech patterns, and reasoning
 <br>
 <br>
@@ -53,7 +50,7 @@ Self-directed research in **large language models**, pursued to deepen my unders
     
     >First-token broadcasters and language-identity head circuits in multilingual LLMs.
     
-  * **First-Token Broadcasters: Mechanistic Origins of Language Identity and Distributed Robustness in Transformers**. \[[Paper](https://arxiv.org/abs/2606.22361)\] 
+  * **First-Token Broadcasters: Mechanistic Origins of Language Identity and Distributed Robustness in Transformers**. \[[Paper](https://neurips.cc/virtual/2026/164703)\] 
 
     >Mechanistic origins of language identity and distributed robustness in multilingual LLMs.
 
