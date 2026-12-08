@@ -3,7 +3,7 @@
 Hi, I'm Anjelo. I generally enjoy mechanisms in any concepts and got into computers. So I decided, let's go explore
 the mechanisms in computers and also build new things with the learned mechanisms, but I learned computers can think so let's do a cross-over
 
-To sum up, I'm generally curious on how things work and tend to chase novelty. But I'm mainly under the AI field.
+To sum up, I'm generally curious on how things work but I'm mainly under the AI field.
 
 ### 💻 Current Status: 
 _Self-learning, finalizing projects, and working on research papers_
