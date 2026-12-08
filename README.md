@@ -61,18 +61,6 @@ Self-directed research in **large language models**, pursued to deepen my unders
     >Mechanistic origins of language identity and distributed robustness in multilingual LLMs.
 
 ---
-
-### 🔬 Experiment Reproduction
-
----
-
-Self-directed experiment reproduction
-
-• **Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning** \[[Link](https://github.com/ajlrza/Workshop-Reliability-Performance-of-Schemas)\]
-
->Table 7 claim on fine-tuning learning rates across LoRA, DoRA, MiLoRA, init[AB], and PiSSA
-
----
   
 ### Hobby
 * **Reading theoretical whitepapers & engineering blogs**
