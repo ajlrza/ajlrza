@@ -6,13 +6,7 @@ the mechanisms in computers and also build new things with the learned mechanism
 To sum up, I'm generally curious on how things work but I'm mainly under the AI field.
 
 ### 💻 Current Status: 
-_Self-learning, finalizing projects, and working on research papers_
-
-### 🤖 Area: 
-_Post-training & Evaluation_
-
-### 🤖 Areas I'm Exploring:
-_Continual Learning, Catastrophic Forgetting_
+_Self-learning and refreshing math background_
 
 ### Question I seek: 
 "How do we model human intelligence onto computers?" 
