@@ -34,16 +34,7 @@ In other words, artificial intelligence should be human-like both in reasoning a
 
 ### 🔬 LLM Research
 
-Self-directed research in **large language models**, pursued to deepen my understanding of scientific methodology and LLM internals. Across multiple co-authored and first-author projects, I contributed to paper design, literature synthesis, and empirical data analysis.
-
----
-
-* **First-Author**
-  
-  * **Is Constrained Narrating Reliable for Multimodal Visual Novels? An Evaluation of Schematic Input Performance in MLLMs**
-    
-    >Designing the full project on constrained decoding and state consistency in visual novel scene generation.
-
+Self-directed research in **large language models**, pursued to deepen my understanding of scientific methodology and LLM internals. Across multiple co-authored projects, I contributed to paper design, literature synthesis, and empirical data analysis.
 
 * **Co-Author**
   
