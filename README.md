@@ -12,7 +12,12 @@ _Self-learning and refreshing math background_
 "How do we model human intelligence onto computers?" 
 I believe that human intelligence has its own quirk that we cannot simply reproduce with silicon, therefore
 we can instead model and perform work-arounds that can achieve near-similar intelligence as humans.
-I explore this question by synthesizing literature, writing scientific claims, and adapting pre-trained models.
+I explore this question by synthesizing literature and writing scientific claims.
+
+### But the brain runs on less power, so the bottleneck could be on efficiency
+Hence, I also explore efficient AI, optimizations, and physical bottlenecks that hinder
+us from scaling general intelligence without a positive relationship with compute requirements.
+In other words, artificial intelligence should be human-like both in reasoning and power.
 
 ---
 
