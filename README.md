@@ -9,7 +9,7 @@ To sum up, I'm generally curious on how things work but I'm mainly under the AI 
 _Self-learning and refreshing linear algebra & differential equation theorems_
 
 ### 💻 Interests: 
-_Deep Learning Efficiency & Architecture, Language Models, Agentic Systems_
+_Efficient AI, Language Models_
 
 ### Question I seek: 
 "How do we model human intelligence onto computers?" 
