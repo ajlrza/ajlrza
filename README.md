@@ -8,6 +8,9 @@ To sum up, I'm generally curious on how things work but I'm mainly under the AI 
 ### 💻 Current Status: 
 _Self-learning and refreshing linear algebra & differential equation theorems_
 
+### 💻 Interests: 
+_Deep Learning Efficiency & Architecture, Language Models, Agentic Systems_
+
 ### Question I seek: 
 "How do we model human intelligence onto computers?" 
 I believe that human intelligence has its own quirk that we cannot simply reproduce with silicon, therefore
