@@ -72,3 +72,6 @@ Self-directed research in **large language models**, pursued to deepen my unders
 * [![Website Status](https://img.shields.io/badge/Website-Online-brightgreen.svg)](https://ajlrza.github.io/)
 
 ---
+
+<img width="414" height="296" alt="e5612ed5-4d40-4d11-9e40-73e0a7a26b0b" src="https://github.com/user-attachments/assets/f71156c0-0d57-4346-9626-b52b4e46e771" />
+
