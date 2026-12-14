@@ -8,6 +8,9 @@ To sum up, I'm generally curious on how things work.
 ### 💻 Current Status: 
 _Self-learning and refreshing linear algebra & differential equation theorems_
 
+### 💻 Interests: 
+_Efficient AI, Language Models_
+
 ### PROFILE: 
 Full Profile -> https://github.com/ajlrza/ajlrza/blob/main/PROFILE.md
 
