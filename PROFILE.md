@@ -1,8 +1,5 @@
 ## PROFILE
 
-### 💻 Interests: 
-_Efficient AI, Language Models_
-
 ### Question I seek: 
 "How do we model human intelligence onto computers?" 
 I believe that human intelligence has its own quirk that we cannot simply reproduce with silicon, therefore
