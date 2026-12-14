@@ -14,9 +14,4 @@ _Efficient AI, Language Models_
 ### PROFILE: 
 Full Profile -> https://github.com/ajlrza/ajlrza/blob/main/PROFILE.md
 
----
-<p align="center">
-  <img width="650" alt="e5612ed5-4d40-4d11-9e40-73e0a7a26b0b" src="https://github.com/user-attachments/assets/f71156c0-0d57-4346-9626-b52b4e46e771" />
-</p>
-
 
