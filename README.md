@@ -6,10 +6,10 @@ the mechanisms in computers and also build new things with the learned mechanism
 To sum up, I'm generally curious on how things work.
 
 ### 💻 Current Status: 
-_Self-learning and refreshing linear algebra & differential equation theorems_
+_Finalizing AetherRouter & MemoryGate_
 
 ### 💻 Interests: 
-_Efficient AI, Language Models_
+_Language Models Research, Applied Language Models & Language Models Systems_
 
 ### PROFILE: 
 Full Profile -> https://github.com/ajlrza/ajlrza/blob/main/PROFILE.md
