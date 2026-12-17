@@ -8,8 +8,14 @@ To sum up, I'm generally curious on how things work.
 ### 💻 Current Status: 
 _Finalizing AetherRouter & MemoryGate_
 
-### 💻 Interests: 
-_Language Models Research, Applied Language Models & Language Models Systems_
+
+
+| Priority | Interest Area | Topics |
+| :--- | :--- | :--- |
+| **Primary** | **Language Models Research** | attention mechanisms, reasoning & post-training |
+| **Secondary** | **Language Models Systems** | Inference routing & orchestration |
+| **Tertiary** | **Applied Language Models** | Context engineering, structured output generation |
+
 
 ### PROFILE: 
 Full Profile -> https://github.com/ajlrza/ajlrza/blob/main/PROFILE.md
