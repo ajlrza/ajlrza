@@ -12,10 +12,8 @@ _Finalizing AetherRouter & MemoryGate_
 
 | Priority | Interest Area | Topics |
 | :--- | :--- | :--- |
-| **Primary** | **Language Models Research** | attention mechanisms, reasoning & post-training |
-| **Secondary** | **Language Models Systems** | Inference routing & orchestration |
-| **Tertiary** | **Applied Language Models** | Context engineering, structured output generation |
-
+| **Primary** | **Language Models Research** | Attention Mechanisms, Reasoning & Post-training |
+| **Secondary** | **Language Models Application** | LLM Routing & Context Management |
 
 ### PROFILE: 
 Full Profile -> https://github.com/ajlrza/ajlrza/blob/main/PROFILE.md
