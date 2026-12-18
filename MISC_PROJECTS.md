@@ -4,13 +4,13 @@ Other parts of the portfolio are listed here, which were short-term interests I 
 
 ```LLM Application Frameworks```
 
-• [**MemoryGate**](https://github.com/ajlrza/MemoryGate): A lightweight memory layer for roleplay chat agents
+• [**MemoryGate**](https://github.com/ajlrza/MemoryGate): A lightweight memory layer inspired by human attention span for agents
 <br>
 <br>
 • [**Syneuro**](https://github.com/ajlrza/Syneuro): A Groq-based lightweight Quantum-inspired Emotion Layer for AI Chatbots
 <br>
 <br>
-• [**AetherRouter**](https://github.com/ajlrza/AetherRouter): Async, multi-provider LLM routing and fallback engine
+• [**AetherRouter**](https://github.com/ajlrza/AetherRouter): Self-service, multi-provider LLM router
 <br>
 <br>
 
