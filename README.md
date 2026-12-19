@@ -6,14 +6,10 @@ the mechanisms in computers and also build new things with the learned mechanism
 To sum up, I'm generally curious on how things work.
 
 ### 💻 Current Status: 
-_Finalizing AetherRouter & MemoryGate_
+_Finalizing Aether suite_
 
-
-
-| Priority | Interest Area | Topics |
-| :--- | :--- | :--- |
-| **Primary** | **Language Models Research** | Attention Mechanisms, Reasoning & Post-training |
-| **Secondary** | **Language Models Application** | LLM Routing & Context Management |
+### Interests
+_Efficient AI, Empirical Studies, LLM Tooling_
 
 ### PROFILE: 
 Full Profile -> https://github.com/ajlrza/ajlrza/blob/main/PROFILE.md
