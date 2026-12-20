@@ -6,7 +6,7 @@ the mechanisms in computers and also build new things with the learned mechanism
 To sum up, I'm generally curious on how things work.
 
 ### 💻 Current Status: 
-_Finalizing Aether suite_
+_Finalizing other projects_
 
 ### Interests
 _Low-Resource & Efficient ML, Deep Learning Mechanisms_
