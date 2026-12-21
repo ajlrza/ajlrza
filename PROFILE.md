@@ -13,17 +13,6 @@ In other words, artificial intelligence should be human-like both in reasoning a
 
 ---
 
-### **Pinned Projects** 
-
-• [**TsundereQwen3-8B-SFT**](https://github.com/ajlrza/TsundereQwen3-8B-SFT) [SOON]: SLM fine-tuned with SFT & LoRA + Hand-written dataset on Tsundere persona, speech patterns, and reasoning
-<br>
-<br>
-• [**PhyQwen2.5-1.5B-Distill**](https://github.com/ajlrza/PhyQwen2.5-1.5B-Distill): SLM fine-tuned with SFT & LoRA + GRPO and Distilled from Qwen3.5-27B reasoning on UGPhysics dataset
-
-> I built LLM application frameworks, devtools & utils, and other contributions at [**MISC**](https://github.com/ajlrza/ajlrza/blob/main/MISC_PROJECTS.md)
-
----
-
 ### 🔬 LLM Research
 
 Self-directed research in **large language models**, pursued to deepen my understanding of scientific methodology and LLM internals. Across multiple co-authored projects, I contributed to paper design, literature synthesis, and empirical data analysis.
