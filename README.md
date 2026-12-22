@@ -9,7 +9,7 @@ To sum up, I'm generally curious on how things work.
 _Finalizing other projects_
 
 ### Interests
-_Deep Learning Architectures & Efficient ML_
+_Deep Learning Architectures, Efficient ML, Systems for ML_
 
 ### PROFILE: 
 Full Profile -> https://github.com/ajlrza/ajlrza/blob/main/PROFILE.md
