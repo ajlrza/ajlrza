@@ -6,7 +6,7 @@ the mechanisms in computers and also build new things with the learned mechanism
 To sum up, I'm generally curious on how things work.
 
 ### Interests
-_Deep Learning Architectures, Efficient ML, Systems for ML_
+_Deep Learning Architectures, Efficient ML, AI Infrastructure_
 
 ### PROFILE: 
 Full Profile -> https://github.com/ajlrza/ajlrza/blob/main/PROFILE.md
