@@ -5,13 +5,7 @@ early days in python programming.
 
 ```LLM Routing```
 
-• [**AetherRouter**](https://github.com/ajlrza/AetherRouter): Self-service, multi-provider LLM router
-<br>
-
-```LLM Post-training```
-
-• [**AetherForge**](https://github.com/ajlrza/AetherForge): 
-Lightweight, SFT post-training framework on HuggingFace
+• [**hf-personal-router**](https://github.com/ajlrza/hf-personal-router): Self-service, HuggingFace-based Models LLM router
 <br>
 
 ```Developer Tool and Utilities```
