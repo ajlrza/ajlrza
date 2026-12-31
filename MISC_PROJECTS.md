@@ -3,14 +3,10 @@
 Projects and contribution during my
 early days in python programming.
 
-```LLM Routing```
-
-• [**hf-personal-router**](https://github.com/ajlrza/hf-personal-router): Self-service, HuggingFace-based Models LLM router
-<br>
-
 ```Developer Tool and Utilities```
 
-• [**QMonitor**](https://github.com/ajlrza/QMonitor): Python monitor tool for quantum experiments in AWS and local environments.
+• [**QMonitor**](https://github.com/ajlrza/QMonitor): Python performance monitoring tool for quantum experiments in AWS and local environments.
+* [**hf-config-inspector**](https://github.com/ajlrza/hf-config-inspector): Dataset utility tool for pre-training, post-training, and evaluation to inspect anomalous datasets
 
 ```Open-Source & Community Contributions```
 
@@ -22,9 +18,6 @@ early days in python programming.
 
   2. [Data Pipeline Refactor](https://github.com/LeeMarshall1113/jetspace-imitation-learning/pull/11) - Refactored data pipeline architecture by decoupling Episode into a standalone dataclass, upgrading EpisodeBuffer storage mechanics, and updating the demo collection script for compatibility.
 
-### TLDR: 
-
-```started programming in python -> learned web dev -> didn't like web dev -> learned AI -> started with traditional ML```
 
 ```-> did linear regressions for fun -> decided that I liked exploring neural networks -> went with perceptrons ->```
 
